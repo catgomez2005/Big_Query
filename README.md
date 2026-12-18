@@ -20,7 +20,7 @@ Practicar el recorrido completo de un análisis de datos: partir de una pregunta
 ## Herramientas
  
 - Google BigQuery (modo sandbox) y SQL estándar.
-- Visualización de resultados con la pestaña de gráficos de BigQuery Studio.
+- Visualización de resultados con la pestaña de gráficos de BigQuery Studio y Data Studio.
 - Técnicas SQL aplicadas: agregaciones (`SUM`, `GROUP BY`), subconsultas correlacionadas, `CASE WHEN`, funciones de ventana (`ROW_NUMBER`) con `QUALIFY`, y ordenamiento de resultados.
  
 ## Preguntas de negocio y resultados
